@@ -1,0 +1,137 @@
+/* Pricing.scss — современный стиль */
+
+.pricing-page {
+    padding: 4rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .pricing-page .header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .pricing-page h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+  }
+  
+  .subtitle {
+    opacity: 0.75;
+    max-width: 600px;
+    margin: 0.5rem auto 0;
+    font-size: 1.1rem;
+  }
+  
+  /* Grid */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  
+  /* Card */
+  .pricing-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    padding: 2rem;
+    border-radius: 1.6rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  .pricing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
+  }
+  
+  /* Popular */
+  .pricing-card.popular {
+    border: 2px solid #1f8f3a;
+    box-shadow: 0 16px 42px rgba(31, 143, 58, 0.25);
+  }
+  
+  .pricing-card .label {
+    position: absolute;
+    top: -12px;
+    right: 16px;
+    background: #1f8f3a;
+    color: #fff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    box-shadow: 0 6px 20px rgba(31, 143, 58, 0.35);
+  }
+  
+  /* Title */
+  .pricing-card h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Price */
+  .price {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #1f8f3a;
+    margin-bottom: 1rem;
+  }
+  
+  /* Description */
+  .desc {
+    opacity: 0.75;
+    margin-bottom: 1.4rem;
+    font-size: 1rem;
+  }
+  
+  /* List */
+  .pricing-card ul {
+    margin-bottom: 1.6rem;
+  }
+  
+  .pricing-card li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+  
+  .pricing-card li svg {
+    color: #1f8f3a;
+  }
+  
+  /* Button */
+  .btn {
+    width: 100%;
+    background: #1f8f3a;
+    color: white;
+    padding: 0.8rem 1rem;
+    border-radius: 1rem;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.25s ease;
+  }
+  
+  .btn:hover {
+    background: #166b2c;
+  }
+  
+  /* Mobile tweaks */
+  @media (max-width: 500px) {
+    .pricing-card {
+      padding: 1.5rem;
+    }
+  
+    .price {
+      font-size: 2rem;
+    }
+  }

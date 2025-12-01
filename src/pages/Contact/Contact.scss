@@ -1,0 +1,62 @@
+.contact-page {
+    padding: 40px 0;
+  
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 20px;
+      align-items: start;
+    }
+  
+    .contact-form {
+      background: #fff;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.04);
+  
+      label {
+         display:block; 
+         margin-bottom:12px;
+          font-size:14px;
+           color:#333; 
+          }
+      input, textarea { 
+        
+        width:100%;
+         padding:10px;
+          border-radius:8px; 
+          border:1px solid #e6e6e6;
+           margin-top:6px;
+            box-sizing:border-box;
+           }
+      .action-row {
+
+         display:flex;
+          gap:12px; 
+          align-items:center;
+           margin-top:8px; 
+          }
+      .status {
+         font-size:14px;
+         }
+      .status.loading { 
+        
+        color:#888;
+      
+      }
+      .status.success { 
+        color:green; 
+      }
+      .status.error {
+
+        color:#c00;
+       }
+    }
+  
+    .info { padding:12px; color:#333; background:transparent; .map-placeholder{ margin-top:12px; background:#f5f6f5; padding:20px; border-radius:8px; text-align:center; color:#777; } }
+  
+    @media(max-width:900px) {
+      .contact-grid { grid-template-columns:1fr; }
+    }
+  }
+  

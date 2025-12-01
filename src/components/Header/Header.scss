@@ -1,0 +1,55 @@
+.header {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+    }
+  
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: #2d7c32;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.3s;
+  
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  
+    nav {
+      display: flex;
+      gap: 28px;
+  
+      a {
+        font-size: 16px;
+        color: #333;
+        text-decoration: none;
+        position: relative;
+        transition: 0.3s;
+  
+        &:hover {
+          color: #2d7c32;
+        }
+  
+        &::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -4px;
+          width: 0;
+          height: 2px;
+        }
+    }
+}
+}

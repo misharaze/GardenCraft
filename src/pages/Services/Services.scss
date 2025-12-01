@@ -1,0 +1,108 @@
+
+
+.services-page {
+    padding: 2rem 0;
+  }
+  
+  .services-page h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+  }
+  
+  .lead {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.8;
+  }
+  
+
+  .services-grid {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  
+  
+  .service-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
+    border-radius: 1.5rem;
+    padding: 1.8rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+  }
+  
+  .service-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .service-card .desc {
+    opacity: 0.8;
+    margin-bottom: 1rem;
+  }
+  
+  .service-card ul {
+    margin-bottom: 1.2rem;
+  }
+  .service-card ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.35rem;
+  }
+  .service-card ul li:before {
+    content: '•';
+    color: #1f8f3a;
+    font-size: 20px;
+    margin-right: 0.5rem;
+  }
+  
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #1f8f3a;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.9rem;
+    transition: background 0.25s ease;
+  }
+  .btn:hover {
+    background: #166b2c;
+  }
+  
+ 
+  .cta-banner {
+    background: #1f8f3a;
+    color: #fff;
+    padding: 3rem 2rem;
+    margin-top: 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  }
+  
+  .cta-banner h3 {
+    font-size: 2rem;
+  }
+  
+  .cta-banner a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: #fff;
+    color: #1f8f3a;
+    padding: 0.8rem 1.6rem;
+    border-radius: 1rem;
+    transition: background 0.25s ease;
+  }
+  .cta-banner a:hover {
+    background: #ececec;
+  }
